@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>VIP xona - Luxury Hotel</title>
+    <link rel="stylesheet" href="html.css">
+</head>
+<body>
+<header>
+    <h1>Luxury Hotel</h1>
+    <nav>
+        <a href="intex.html">Bosh sahifa</a>
+        <a href="intex.html#rooms">Xonalar</a>
+        <a href="intex.html#services">Xizmatlar</a>
+        <a href="intex.html#contact">Bog‘lanish</a>
+    </nav>
+</header>
+
+<section class="rooms">
+    <h2>VIP xona</h2>
+    <p>Eng yuqori darajadagi shaxsiy xizmat va lyuks interyer. Maxsus talablar uchun ideal.</p>
+    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" alt="VIP xona" style="width:100%;max-width:700px;border-radius:12px;margin-top:20px;">
+    <p style="margin-top:24px;font-size:18px;">Narx: <strong>350$ / kecha</strong></p>
+    <p>VIP xonada: keng jihozlangan yashash maydoni, premium qulayliklar, maxsus xizmatlar va eksklyuziv atmosfera.</p>
+
+    <div class="room-services">
+        <h3>Xizmatlar</h3>
+        <ul>
+            <li>Shaxsiy konsyerj xizmati va VIP kutib olish.</li>
+            <li>24/7 xona xizmati, oshxona va ichimliklar yetkazib berish.</li>
+            <li>Premium spa paketlari, massaj va maxsus dam olish dasturlari.</li>
+            <li>Imtiyozli chegirmalar, gazeta va ishchi stansiya.</li>
+            <li>Maxsus toza uy-joy xizmati, kiyim dazmollash va sovg‘a paketlari.</li>
+        </ul>
+    </div>
+
+    <div class="room-video">
+        <h3>Room tour videosi</h3>
+        <iframe src="https://www.youtube.com/embed/2Vv-BfVoq4g" title="Room tour video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+    <button class="card-button" onclick="openModal()" style="margin-top:30px;display:inline-block;">Bron qilish</button>
+    <a href="intex.html#rooms" class="card-button" style="margin-top:12px;display:inline-block;">Sahifaga qaytish</a>
+</section>
+
+<footer>
+    <p>© 2026 Luxury Hotel</p>
+</footer>
+
+<!-- MODAL (POPUP) -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>Bron qilish</h2>
+
+        <input type="text" placeholder="Ismingiz">
+        <input type="date">
+        <input type="number" placeholder="Necha kun">
+
+        <button onclick="book()">Yuborish</button>
+    </div>
+</div>
+
+<script>
+function openModal() {
+    document.getElementById("modal").style.display = "flex";
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+
+function book() {
+    alert("Bron muvaffaqiyatli qilindi!");
+    closeModal();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Lyuks xona - Luxury Hotel</title>
+    <link rel="stylesheet" href="html.css">
+</head>
+<body>
+<header>
+    <h1>Luxury Hotel</h1>
+    <nav>
+        <a href="intex.html">Bosh sahifa</a>
+        <a href="intex.html#rooms">Xonalar</a>
+        <a href="intex.html#services">Xizmatlar</a>
+        <a href="intex.html#contact">Bog‘lanish</a>
+    </nav>
+</header>
+
+<section class="rooms">
+    <h2>Lyuks xona</h2>
+    <p>Keng, zamonaviy jihozlangan xonada premium xizmatlar va mukammal qulayliklar taqdim etiladi.</p>
+    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427" alt="Lyuks xona" style="width:100%;max-width:700px;border-radius:12px;margin-top:20px;">
+    <p style="margin-top:24px;font-size:18px;">Narx: <strong>200$ / kecha</strong></p>
+    <p>Lyuks xonada: yotoq, kengroq joy, mini bar, kngona televizor va maxsus xizmatlar.</p>
+
+    <div class="room-services">
+        <h3>Xizmatlar</h3>
+        <ul>
+            <li>Oldindan buyurtma bilan nonushta xonaga yetkazib berish.</li>
+            <li>Mini bar va sovutgich ichidagi iste’molga tayyor ichimliklar.</li>
+            <li>24 soatlik xona xizmati va ichki tozalash.</li>
+            <li>Premium yostiq va choyshab to‘plamlari.</li>
+            <li>Spa, sauna va massaj paketlariga afzalliklar.</li>
+        </ul>
+    </div>
+
+    <div class="room-video">
+        <h3>Room tour videosi</h3>
+        <iframe src="https://www.youtube.com/embed/2Vv-BfVoq4g" title="Room tour video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+    <button class="card-button" onclick="openModal()" style="margin-top:30px;display:inline-block;">Bron qilish</button>
+    <a href="intex.html#rooms" class="card-button" style="margin-top:12px;display:inline-block;">Sahifaga qaytish</a>
+</section>
+
+<footer>
+    <p>© 2026 Luxury Hotel</p>
+</footer>
+
+<!-- MODAL (POPUP) -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>Bron qilish</h2>
+
+        <input type="text" placeholder="Ismingiz">
+        <input type="date">
+        <input type="number" placeholder="Necha kun">
+
+        <button onclick="book()">Yuborish</button>
+    </div>
+</div>
+
+<script>
+function openModal() {
+    document.getElementById("modal").style.display = "flex";
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+
+function book() {
+    alert("Bron muvaffaqiyatli qilindi!");
+    closeModal();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,364 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Header */
+header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: white;
+    padding: 15px 30px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    height: 90vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    padding: 0 20px;
+    max-width: 900px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: heroTextAppear 1.5s ease 7s forwards;
+}
+
+@keyframes heroTextAppear {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content h2 {
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    margin-bottom: 18px;
+    letter-spacing: 0.05em;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+/* Rooms */
+.rooms {
+    padding: 50px;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    width: 220px;
+    margin: 15px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    transition: 0.3s;
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-button {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: #222;
+    color: white;
+    font-size: 14px;
+}
+
+.card:hover .card-button {
+    background: gold;
+    color: black;
+}
+
+.room-video {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.room-video h3 {
+    margin-bottom: 16px;
+}
+
+.room-video iframe {
+    width: 100%;
+    max-width: 760px;
+    height: 428px;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+.room-services {
+    margin-top: 28px;
+    text-align: left;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.room-services h3 {
+    margin-bottom: 14px;
+}
+
+.room-services ul {
+    list-style: disc inside;
+    color: #444;
+    line-height: 1.8;
+}
+
+.room-services ul li {
+    margin-bottom: 10px;
+}
+
+/* Services */
+.services {
+    padding: 60px 50px;
+    background: #f8f4ef;
+    text-align: center;
+}
+
+.services h2 {
+    margin-bottom: 10px;
+}
+
+.services p {
+    max-width: 740px;
+    margin: 0 auto 35px;
+    color: #4a4a4a;
+    line-height: 1.7;
+}
+
+.service-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+.service-card {
+    background: white;
+    width: 260px;
+    padding: 28px 22px;
+    border-radius: 24px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    text-align: left;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.12);
+}
+
+.service-card .icon {
+    width: 60px;
+    height: 60px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: gold;
+    color: #111;
+    border-radius: 50%;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.service-card h3 {
+    margin: 0 0 12px;
+}
+
+.service-card p {
+    margin: 0;
+    color: #555;
+    line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+    .service-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.contact {
+    padding-bottom: 60px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    padding: 0;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-link.telegram {
+    background: #0088cc;
+    box-shadow: 0 10px 20px rgba(0, 136, 204, 0.25);
+}
+
+.social-link.instagram {
+    background: radial-gradient(circle at 30% 30%, #feda75 0%, #d6249f 45%, #285aeb 100%);
+    box-shadow: 0 10px 20px rgba(146, 38, 190, 0.25);
+}
+
+.social-link.facebook {
+    background: #1877f2;
+    box-shadow: 0 10px 20px rgba(24, 119, 242, 0.25);
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+    margin: 0;
+}
+
+.social-link svg {
+    width: 32px;
+    height: 32px;
+}
+
+.social-link:hover {
+    transform: translateY(-3px);
+    opacity: 0.95;
+}
+
+.social-link.telegram {
+    background: #0088cc;
+}
+
+.social-link.instagram {
+    background: radial-gradient(circle at 30% 30%, #feda75, #d6249f 50%, #285aeb);
+}
+
+.social-link.facebook {
+    background: #1877f2;
+}
+
+.card img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* VIP */
+.vip {
+    border: 2px solid gold;
+    box-shadow: 0 0 10px gold;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 300px;
+}
+
+.modal-content input {
+    width: 90%;
+    margin: 10px;
+    padding: 8px;
+}
+
+.modal-content button {
+    padding: 10px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+}
+
+.close {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
